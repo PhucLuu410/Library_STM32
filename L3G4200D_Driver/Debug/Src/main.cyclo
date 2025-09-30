@@ -1,0 +1,5 @@
+../Src/main.c:51:5:main	1
+../Src/main.c:62:6:RCC_Init	1
+../Src/main.c:69:6:GPIO_Init	1
+../Src/main.c:77:6:I2C_Init	1
+../Src/main.c:88:6:I2C_Transmit	5
